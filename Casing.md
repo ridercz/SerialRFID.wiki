@@ -1,4 +1,4 @@
-There is case model available for 3D printing in the `Case` folder.
+There is case model available for 3D printing in the `Case` folder or on [Thingiverse](https://www.thingiverse.com/thing:2349265).
 
 * **STL files** (see `SerialRfidCase_xray.png` for assembly instructions)
   * `SerialRfidCase_bottom.stl` - bottom part
