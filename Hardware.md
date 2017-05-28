@@ -1,7 +1,7 @@
 ## Components required
 * MFRC522/RC522 reader module
 * Arduino Nano (you can use any Arduino compatible board, but the casing expects Nano)
-* Piezzo beeper (optional)
+* Piezo beeper (optional)
 
 ## Hardware connection
 
